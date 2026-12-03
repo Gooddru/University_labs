@@ -42,3 +42,7 @@
 	path = Network-Tech
 	url = https://github.com/Gooddru/Network-Tech.git
 	branch = main
+[submodule "Probability-Theory-and-Advanced-Statistics"]
+	path = Probability-Theory-and-Advanced-Statistics
+	url = https://github.com/Gooddru/Probability-Theory-and-Advanced-Statistics.git
+	branch = main
