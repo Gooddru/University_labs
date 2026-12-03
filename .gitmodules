@@ -1,22 +1,6 @@
-[submodule "algosi"]
-	path = algosi
-	url = https://github.com/Gooddru/Algosi.git
-	branch = main
-[submodule "algosi_first"]
-	path = algosi_first
-	url = https://github.com/Gooddru/Algosi_first.git
-	branch = main
 [submodule "linal"]
 	path = linal
 	url = https://github.com/Gooddru/linal.git
-	branch = main
-[submodule "python"]
-	path = python
-	url = https://github.com/Gooddru/python.git
-	branch = main
-[submodule "python_first"]
-	path = python_first
-	url = https://github.com/Gooddru/python_first.git
 	branch = main
 [submodule "Numerical_Methods"]
 	path = Numerical_Methods
@@ -45,4 +29,20 @@
 [submodule "Probability-Theory-and-Advanced-Statistics"]
 	path = Probability-Theory-and-Advanced-Statistics
 	url = https://github.com/Gooddru/Probability-Theory-and-Advanced-Statistics.git
+	branch = main
+[submodule "ADS_2sem"]
+	path = ADS_2sem
+	url = https://github.com/Gooddru/ADS_2sem.git
+	branch = main
+[submodule "ADS_1sem"]
+	path = ADS_1sem
+	url = https://github.com/Gooddru/ADS_1sem.git
+	branch = main
+[submodule "Python-Programming-and-Data-Processing-2sem"]
+	path = Python-Programming-and-Data-Processing-2sem
+	url = https://github.com/Gooddru/Python-Programming-and-Data-Processing-2sem.git
+	branch = main
+[submodule "Python-Programming-and-Data-Processing-1sem"]
+	path = Python-Programming-and-Data-Processing-1sem
+	url = https://github.com/Gooddru/Python-Programming-and-Data-Processing-1sem.git
 	branch = main
