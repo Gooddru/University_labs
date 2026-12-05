@@ -18,6 +18,7 @@
 | [Статистика и анализ данных](https://github.com/Gooddru/Statistics-and-Data-Analysis) | Python, Jupyter, Yahoo Finance |
 | [Теория вероятностей и продвинутая статистика](https://github.com/Gooddru/Probability-Theory-and-Advanced-Statistics) | Python, Jupyter |
 | [Численные методы анализа](https://github.com/Gooddru/Numerical-methods-of-analysis) | Python, Jupyter |
+| [Методы оптимизации](https://github.com/Gooddru/Optimization-methods) | Python, Jupyter |
 | [Россия в истории современных международных отношений](https://github.com/Gooddru/History-of-Russia-in-relations) | HTML, CSS, JavaScript, SVG |
 | [Основы баз данных](https://github.com/Gooddru/OBD) | SQL, PostgreSQL |
 | [Сетевые технологии](https://github.com/Gooddru/Network-Tech) | Bash, Python, YAML, Linux CLI, BIND, Cisco IOS, Cisco Packet Tracer |

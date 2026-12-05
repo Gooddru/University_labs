@@ -46,3 +46,7 @@
 	path = Python-Programming-and-Data-Processing-1sem
 	url = https://github.com/Gooddru/Python-Programming-and-Data-Processing-1sem.git
 	branch = main
+[submodule "Optimization-methods"]
+	path = Optimization-methods
+	url = https://github.com/Gooddru/Optimization-methods.git
+	branch = main
