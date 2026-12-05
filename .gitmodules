@@ -1,6 +1,6 @@
-[submodule "linal"]
-	path = linal
-	url = https://github.com/Gooddru/linal.git
+[submodule "Linear-Algebra-and-Data-Processing"]
+	path = Linear-Algebra-and-Data-Processing
+	url = https://github.com/Gooddru/Linear-Algebra-and-Data-Processing.git
 	branch = main
 [submodule "Numerical_Methods"]
 	path = Numerical_Methods
@@ -10,9 +10,9 @@
 	path = Statistics-and-Data-Analysis
 	url = https://github.com/Gooddru/Statistics-and-Data-Analysis.git
 	branch = main
-[submodule "matan"]
-	path = matan
-	url = https://github.com/Gooddru/matan.git
+[submodule "Calculus-and-Foundations-of-Computation"]
+	path = Calculus-and-Foundations-of-Computation
+	url = https://github.com/Gooddru/Calculus-and-Foundations-of-Computation.git
 	branch = main
 [submodule "History-of-Russia-in-relations"]
 	path = History-of-Russia-in-relations

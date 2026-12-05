@@ -9,8 +9,8 @@
 
 | Дисциплина | Языки и инструменты |
 | --- | --- |
-| [Математический анализ и основы вычислений](https://github.com/Gooddru/matan) | Python, Jupyter |
-| [Линейная алгебра и обработка данных](https://github.com/Gooddru/linal) | Python, Jupyter |
+| [Математический анализ и основы вычислений](https://github.com/Gooddru/Calculus-and-Foundations-of-Computation) | Python, Jupyter |
+| [Линейная алгебра и обработка данных](https://github.com/Gooddru/Linear-Algebra-and-Data-Processing) | Python, Jupyter |
 | [Алгоритмы и структуры данных · 1-й семестр](https://github.com/Gooddru/ADS_1sem) | C++, Python |
 | [Алгоритмы и структуры данных · 2-й семестр](https://github.com/Gooddru/ADS_2sem) | C++, Python, Jupyter |
 | [Программирование и обработка данных на Python · 1-й семестр](https://github.com/Gooddru/Python-Programming-and-Data-Processing-1sem) | Python, VK API |
